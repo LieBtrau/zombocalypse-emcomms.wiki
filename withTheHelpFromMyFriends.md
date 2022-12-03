@@ -1,4 +1,4 @@
-* [Let's present this in front of a closed curtain.](https://www.youtube.com/watch?v=Qdb0aEh4zNE)
+* [Let's present this in front of a closed curtain.](https://www.youtube.com/watch?v=L5B-0Psor9Q)
 * [Busy night on CB, with helpful imagery](https://www.youtube.com/watch?v=Qdb0aEh4zNE)
 * [Electronics on the floor](https://www.youtube.com/watch?v=h-IEjBNfbFc)
 * [Me'ers of junk behind me](https://www.youtube.com/watch?v=nZ-G4hJCTSM&t=841s)
