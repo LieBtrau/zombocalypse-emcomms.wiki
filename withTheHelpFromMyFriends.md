@@ -1,0 +1,5 @@
+* [Let's present this in front of a closed curtain.](https://www.youtube.com/watch?v=Qdb0aEh4zNE)
+* [Busy night on CB, with helpful imagery](https://www.youtube.com/watch?v=Qdb0aEh4zNE)
+* [Electronics on the floor](https://www.youtube.com/watch?v=h-IEjBNfbFc)
+* [Me'ers of junk behind me](https://www.youtube.com/watch?v=nZ-G4hJCTSM&t=841s)
+* [Let's film this while it's getting dark](https://www.youtube.com/watch?v=yEnqAQbQTcE&t=230s)
